@@ -1,6 +1,16 @@
 # Intro
 
+This document provides a step-by-step example of how to calculate the key geometrical parameters for designing a centrifugal pump.
+
+The dimensioning process has also been written into a Python script.
+
+
 # Input Data
+
+* V [m^3/s] = .011
+* h [m] = 25
+* rho [kg/m^3] = 1000
+
 
 # Preliminary Project
 
